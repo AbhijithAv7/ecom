@@ -1,0 +1,151 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f2f2f2;
+}
+
+.login-box{
+    width: 400px;
+    margin: 140px auto;
+    padding: 30px;
+    background-color: white;
+    border: 1px solid #ccc;
+    border-radius: 15px;
+}
+
+.login-box input {
+    width: 100%;
+    padding: 8px;
+    margin-bottom: 10px;
+}
+
+.login-box input[type="submit"] {
+    background-color: rgb(57, 86, 255);
+    color: white;
+    border: none;
+}
+
+.register-box {
+    width: 350px;
+    margin: 80px auto;
+    padding: 30px;
+    background-color: white;
+    border: 1px solid #ccc;
+    border-radius: 10px;
+}
+
+.register-box input {
+    width: 100%;
+    padding: 8px;
+    margin-bottom: 10px;
+}
+
+.register-box input[type="submit"] {
+    background-color: rgb(57, 86, 255);
+    color: white;
+    border: none;
+}
+
+.home-box{
+    width: 800px;
+    margin: 80px auto;
+    padding: 200px;
+    background-color: white;
+    border: 1px solid #ccc;
+    border-radius: 10px;
+    font-family: 'Times New Roman', Times, serif;
+    background: linear-gradient(to right, red, blue);
+}
+.home-box h2{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+}
+
+
+.container-form {
+    width: 400px;
+    margin: 40px auto;
+}
+
+
+h2 {
+    text-align: center;
+}
+
+.container-form input,
+.container-form textarea,
+.container-form select {
+    width: 100%;
+    padding: 6px;
+    margin-bottom: 10px;
+}
+
+.container-form button {
+    padding: 8px 15px;
+    background-color: blue;
+    color: white;
+    border: none;
+}
+
+button {
+    padding: 8px 15px;
+    background-color: blue;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: darkblue;
+}
+
+a {
+    display: inline-block;
+    margin-top: 10px;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    margin: 0;
+    padding: 20px;
+}
+
+h2 {
+    text-align: center;
+}
+
+.btn {
+    display: inline-block;
+    padding: 8px 15px;
+    background-color: #3498db;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+    margin: 5px 0;
+}
+
+.btn:hover {
+    background-color: #2980b9;
+}
+
+.product-box {
+    background-color: white;
+    padding: 15px;
+    margin: 15px 0;
+    border-radius: 8px;
+    box-shadow: 0 0 5px rgba(0,0,0,0.1);
+}
+
+.view {
+    background-color: green;
+}
+
+.edit {
+    background-color: orange;
+}
+
+.delete {
+    background-color: red;
+}
